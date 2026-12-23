@@ -1,22 +1,51 @@
-# SuperMario-WebGame
-Hi, this is my personal super mario web game project. Everything is animated e interactive. 
-This is a special project school which was assigned to me in order to learn and improve web developing skills such as Javascript algorithms and css stylish. Everythin, except for the assets, has been relized by me with css and html. Nobody tells me how to code a video game such as super mario so I had to come out with something by using my imagination.
+# Super Mario Web Game
 
-The users information is stored in session and local storage so they are likely to expire as soon as the browser closes
+A playable platform game inspired by Super Mario, written in plain JavaScript, HTML and CSS, with no game engine or framework.
 
-# How to use 
-You have merely lunch the login.html file in the LOGIN directory by clicking on it.
+It started as a school assignment to practise JavaScript and CSS. I worked out the game logic myself, including gravity, collisions, sprite animation and level loading.
 
-![Screenshot 2024-06-17 125106](https://github.com/FullMonkeyy/Super-Mario-Web-Game/assets/144152021/ece54514-d33d-4dd2-bb73-3ae1d2757c25)
+## Features
 
-Than you will have to register and access to the game. Actually points are not storaged on any kind of files because they are just saved in the local storage and even the accounts as well. 
-![Screenshot 2024-06-17 125358](https://github.com/FullMonkeyy/Super-Mario-Web-Game/assets/144152021/3cdf728c-97e8-4b96-9e20-8ca1f99d1b55)
+- Rendering on an HTML5 canvas with animated sprites
+- Gravity, jumping and collision detection
+- Coins, enemies, health and an end-of-level flag
+- Three selectable levels, built from JSON-like data
+- Music, sound effects and pause
+- Simple registration and login pages
 
-In the end choose your level and just play!
+## Screenshots
 
-![Screenshot 2024-06-17 125433](https://github.com/FullMonkeyy/Super-Mario-Web-Game/assets/144152021/01a0936c-f6d9-4141-bd88-89a148b3a1d9)
+![Login page](https://github.com/FullMonkeyy/Super-Mario-Web-Game/assets/144152021/ece54514-d33d-4dd2-bb73-3ae1d2757c25)
 
-By the way, the level 0 and 1 are not native of my project. As matter of fact those levels are fetched from apis created by my web network professor. I just received the name of the element and its posion then I have to display in the game. Only the third one is developed by me.
-Since my professor manages level 0 and 1 apis I can't ensure that apis still work :(  -> Anyway the level 2 is completely fine
+![Level selection](https://github.com/FullMonkeyy/Super-Mario-Web-Game/assets/144152021/3cdf728c-97e8-4b96-9e20-8ca1f99d1b55)
 
-Have fun!
+![Gameplay](https://github.com/FullMonkeyy/Super-Mario-Web-Game/assets/144152021/01a0936c-f6d9-4141-bd88-89a148b3a1d9)
+
+## How to play
+
+1. Clone or download the repository.
+2. Open `Super Mario/LOGIN/login.html` in your browser.
+3. Register, log in and choose a level.
+
+| Key | Action |
+| --- | --- |
+| Left arrow | Move left |
+| Right arrow | Move right |
+| Up arrow | Jump |
+
+**Start with level 2.** I designed it myself and it is included in the repository. Levels 0 and 1 are loaded from an API run by my teacher, so they only work while that service is online.
+
+## Project structure
+
+| File | Content |
+| --- | --- |
+| `Super Mario/LOGIN/` | Registration and login pages |
+| `Super Mario/Gioco/Classes.js` | Game objects |
+| `Super Mario/Gioco/GameManagment.js` | Game loop, physics and collisions |
+| `Super Mario/Gioco/LoadLevel.js` | Level loading, input and audio |
+| `Super Mario/Gioco/Level2.js` | Level 2 data |
+
+## Notes
+
+- Accounts and scores are kept in the browser's session storage, so they disappear when the tab is closed. Do not use a real password.
+- Super Mario and its characters belong to Nintendo. This is a non-commercial study project, and the graphics and sounds are not mine.
